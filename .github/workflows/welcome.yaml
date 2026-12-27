@@ -17,3 +17,9 @@ jobs:
         run: |
           echo "${{github.repository}}"
           echo "${{github.repositoryUrl}}"
+	  echo "${{github.ref}}"
+	  echo "${{github.event_name}}"
+	  echo "${{github.actor}}"
+	  echo "${{github.event}}"
+	  echo "_____________________"
+	  echo "${{toJSON(github)}}"
