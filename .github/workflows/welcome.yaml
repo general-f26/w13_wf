@@ -13,3 +13,7 @@ jobs:
         run: echo "My Name $my_name"
       - name: Random Step
         run: echo "This is random Step"
+      - name: Repo Information
+        run: |
+          echo "${{github.repository}}"
+          echo "${{github.repositoryUrl}}"
