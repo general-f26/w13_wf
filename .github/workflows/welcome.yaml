@@ -1,9 +1,13 @@
 name: welcome_workflow
 on:
   workflow_dispatch:
+env:
+  my_name: "Imran Ashraf"
 jobs:
   first_job:
     runs-on: ubuntu-latest
     steps:
       - name: Welcome Step
         run: echo "Welcome To Github Actions"
+      - name: My Name
+        run: ehco "My Name: $my_name"
