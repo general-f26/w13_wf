@@ -10,4 +10,4 @@ jobs:
       - name: Welcome Step
         run: echo "Welcome To Github Actions"
       - name: My Name
-        run: echo "My Name: $my_name"  
+        run: echo "My Name $my_name"  
